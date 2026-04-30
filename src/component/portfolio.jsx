@@ -282,7 +282,7 @@ export default function Portfolio() {
             <a href="#contact" className="hover:text-blue-400">Contact</a>
           </div>
 
-          <a href="#contact" className="rounded-full bg-blue-500 px-5 py-2 text-sm font-semibold">
+          <a href="#contact" className="rounded-full bg-blue-500 px-5 py-2 text-sm text-white hover:bg-blue-300 font-semibold">
             Hire Me
           </a>
         </div>
@@ -305,7 +305,7 @@ export default function Portfolio() {
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
-            <a href="#projects" className="rounded-full bg-blue-500 px-6 py-3 font-semibold">
+            <a href="#projects" className="rounded-full bg-blue-500 px-6 py-3 font-semibold  text-white hover:bg-blue-300">
               View Projects
             </a>
 
@@ -435,10 +435,18 @@ export default function Portfolio() {
               ✉️ Email
             </a>
 
-            <a href="tel:+910000000000" className="rounded-full border border-white/20 px-6 py-3 font-semibold flex gap-2">
+            {/* <a href="tel:+910000000000" className="rounded-full border border-white/20 px-6 py-3 font-semibold flex gap-2">
               📞 Phone
-            </a>
+            </a> */}
 
+            <a
+              href="https://wa.me/919344747086"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-white/20 px-6 py-3 font-semibold flex gap-2"
+            >
+              💬 WhatsApp
+            </a>
             <a href="#" className="rounded-full border border-white/20 px-6 py-3 font-semibold">
               GitHub
             </a>
