@@ -9,15 +9,15 @@ export default function Portfolio() {
   const [roleIndex, setRoleIndex] = useState(0);
   const name = "Pounraj";
 
-  const colors = [
-    "text-blue-400",
-    "text-purple-400",
-    "text-pink-400",
-    "text-green-400",
-    "text-yellow-400",
-    "text-cyan-400",
-    "text-orange-400",
-  ];
+  // const colors = [
+  //   "text-blue-400",
+  //   "text-purple-400",
+  //   "text-pink-400",
+  //   "text-green-400",
+  //   "text-yellow-400",
+  //   "text-cyan-400",
+  //   "text-orange-400",
+  // ];
 
 
 
@@ -112,7 +112,6 @@ export default function Portfolio() {
                   repeat: Infinity,
                   repeatDelay: 1,
                 }}
-                className={`inline-block ${colors[index % colors.length]}`}
               >
                 {letter}
               </motion.span>
@@ -145,6 +144,9 @@ export default function Portfolio() {
   ))}
 </div> */}
           <div className="hidden md:flex items-center gap-3 text-sm">
+            <div className="md:hidden">
+              <button className="text-white">☰</button>
+            </div>
             {["Home", "About", "Skills", "Projects", "Contact"].map((item) => (
               <a
                 key={item}
@@ -160,26 +162,25 @@ export default function Portfolio() {
             Hire Me
           </a> */}
 
-          {/* <a href="#contact" className="buttonview relative inline-block px-6 py-3 font-semibold text-white bg-blue-500 rounded-lg overflow-hidden group whitespace-nowrap">
+          <a href="#contact" className="buttonview relative inline-block px-6 py-3 font-semibold text-white bg-blue-500 rounded-lg overflow-hidden group whitespace-nowrap">
 
-          
+
             <span className="relative z-10">Hire Me</span>
 
 
 
-          </a> */}
+          </a>
 
-          <a
+          {/* <a
             href="#contact"
             className="buttonview relative inline-block px-6 py-3 font-semibold text-white bg-blue-500 rounded-lg overflow-hidden whitespace-nowrap"
           >
             <span className="relative z-10">Hire Me</span>
 
-            {/* Drip elements */}
             <span className="drip"></span>
             <span className="drip delay-1"></span>
             <span className="drip delay-2"></span>
-          </a>
+          </a> */}
         </div>
       </nav>
 
@@ -187,12 +188,7 @@ export default function Portfolio() {
         <motion.div initial="hidden" animate="show" variants={fadeUp}>
           <p className="text-blue-400 font-semibold mb-3">Hi, I am</p>
 
-          {/* <h2 className="text-4xl md:text-6xl font-extrabold leading-tight">
-            Pounraj
-            <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400">
-              Full Stack Developer
-            </span>
-          </h2> */}
+
 
           <h2 className="text-4xl md:text-6xl font-extrabold leading-tight">
             Pounraj
@@ -380,11 +376,15 @@ export default function Portfolio() {
             >
               <i className="bi bi-whatsapp text-white text-4xl"></i>
             </a>
-            <a href="#" className="rounded-full border border-white/20 px-6 py-3 font-semibold">
-              GitHub
-            </a>
 
-            <a href="#" className="rounded-full border border-white/20 px-6 py-3 font-semibold">
+
+
+            <a
+              href="https://www.linkedin.com/in/pounraj-s-270323280/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-white/20 px-6 py-3 font-semibold"
+            >
               LinkedIn
             </a>
           </div>
@@ -393,3 +393,4 @@ export default function Portfolio() {
     </div>
   );
 }
+
