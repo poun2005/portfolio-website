@@ -19,7 +19,7 @@ const Hero = () => {
              Hello, I'm
           </p>
 
-          <h1 className="text-5xl md:text-7xl font-black leading-tight">
+          <h1 className=" mt-13 text-5xl md:text-7xl font-black leading-tight">
             Pounraj
           </h1>
 

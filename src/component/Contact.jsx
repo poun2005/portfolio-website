@@ -85,14 +85,14 @@ const Contact = () => {
             <div className="flex gap-5 mt-10">
 
              <a
-  href="#"
+  href="https://github.com/poun2005/portfolio-website"
   className="w-12 h-12 rounded-full bg-slate-950 border border-slate-800 flex items-center justify-center hover:bg-cyan-500 hover:text-black transition"
 >
   <FaGithub size={22} />
 </a>
 
 <a
-  href="#"
+  href="https://www.linkedin.com/in/pounraj-s-270323280/"
   className="w-12 h-12 rounded-full bg-slate-950 border border-slate-800 flex items-center justify-center hover:bg-cyan-500 hover:text-black transition"
 >
   <FaLinkedin size={22} />

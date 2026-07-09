@@ -14,7 +14,7 @@ const projects = [
       "MySQL",
     ],
 
-    github: "#",
+    github: "https://github.com/poun2005/portfolio-website",
     demo: "#",
   },
 
@@ -30,7 +30,7 @@ const projects = [
       "Tailwind",
     ],
 
-    github: "#",
+    github:"https://github.com/poun2005/portfolio-website",
     demo: "#",
   },
 ];
@@ -114,7 +114,7 @@ const Projects = () => {
                     GitHub
                   </a>
 
-                  <a
+                  {/* <a
                     href={project.demo}
                     target="_blank"
                     rel="noreferrer"
@@ -122,7 +122,7 @@ const Projects = () => {
                   >
                     <ExternalLink size={18} />
                     Live Demo
-                  </a>
+                  </a> */}
 
                 </div>
 
